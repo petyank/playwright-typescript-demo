@@ -1,0 +1,12 @@
+{
+  "todos": [
+    { "title": "Buy groceries", "completed": false },
+    { "title": "Write automation tests", "completed": false },
+    { "title": "Review pull request", "completed": true }
+  ],
+  "samplePost": {
+    "title": "Framework demo post",
+    "body": "Created by the Playwright TypeScript starter framework.",
+    "userId": 1
+  }
+}
